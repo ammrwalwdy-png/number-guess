@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>خمّن الرقم</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🎯 خمّن الرقم</h1>
+    <p>اختار رقم بين <strong>1</strong> و <strong>100</strong></p>
+
+    <div class="input-row">
+      <input type="number" id="guessInput" min="1" max="100" placeholder="اكتب رقمك هنا">
+      <button id="guessBtn">تخمين</button>
+    </div>
+
+    <p id="message" class="message">ابدأ التخمين!</p>
+    <p id="attempts">عدد المحاولات: 0</p>
+
+    <button id="resetBtn" class="reset">لعبة جديدة</button>
+  </main>
+
+  <script src="./index.js"></script>
+</body>
+</html>
